@@ -1,0 +1,1 @@
+object creation, 5 types: prototypal, pseudoclassical, functional, functional shared, es6
