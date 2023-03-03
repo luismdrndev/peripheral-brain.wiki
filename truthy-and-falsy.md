@@ -1,0 +1,1 @@
+a string does not equal true but it does equal truthy. use bangs to check if true, false, truthy or falsy
