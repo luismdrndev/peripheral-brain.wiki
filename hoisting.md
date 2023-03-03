@@ -1,0 +1,1 @@
+when var is used to declare a variable at runtime the variable is made globally available by being placed in the global object which in a lot of cases is document or window
