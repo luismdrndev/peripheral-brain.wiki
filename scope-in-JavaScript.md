@@ -1,0 +1,1 @@
+scope refers to the group of references(functions, primitive values) that are present or available within a certain region wether that is global or local. new scopes are created inside of functions
