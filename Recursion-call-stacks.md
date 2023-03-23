@@ -1,0 +1,1 @@
+the function call inside of function expression/ declaration is put at the top of the stack
