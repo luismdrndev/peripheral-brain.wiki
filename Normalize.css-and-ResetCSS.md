@@ -1,0 +1,1 @@
+its a file that can be used to give all browsers a clean slate to interpret html
