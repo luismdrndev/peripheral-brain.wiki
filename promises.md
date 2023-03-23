@@ -1,0 +1,1 @@
+when a function returns a promise the .then code will only execute once the function is done executing. there is a .catch at the end incase there is an error
