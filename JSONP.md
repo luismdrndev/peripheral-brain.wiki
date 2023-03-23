@@ -1,0 +1,1 @@
+special criteria must be met in order to return proper response from server
