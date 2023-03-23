@@ -1,0 +1,1 @@
+terminal encoding standard for enumerating during processes
