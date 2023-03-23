@@ -1,0 +1,1 @@
+arrays have built in methods such as array.push or .pop() to manipulate arrays after declaration or build new arrays
