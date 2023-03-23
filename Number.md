@@ -1,0 +1,1 @@
+js keyword that denotes an integer. can be used as a function and called to return a number from a string
