@@ -1,0 +1,1 @@
+the interviewers might ask trick questions to test js proficicency
