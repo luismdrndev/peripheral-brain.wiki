@@ -1,0 +1,1 @@
+there are css supersets meant to make style editing easier
