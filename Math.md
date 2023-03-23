@@ -1,0 +1,1 @@
+there is floor which rounds down to nearest whole number. there is max and min which return max and min from inputed array
