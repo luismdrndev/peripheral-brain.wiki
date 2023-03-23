@@ -1,0 +1,1 @@
+new way of modifying key value pairs in javascript object
