@@ -1,0 +1,1 @@
+cut a foo into several params
