@@ -1,0 +1,1 @@
+you can pull properties with values based on name using the new es6 syntax let [ a, b] = [ 1, 2]
