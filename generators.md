@@ -1,0 +1,1 @@
+function expression with a syntax that allows for the function to be executed differently based on call
