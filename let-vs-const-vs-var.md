@@ -1,0 +1,1 @@
+with var the variable is put on the global object like the window. with let you can reassign value to variable. with const the value can change for example with .push but cannot be reassigned
