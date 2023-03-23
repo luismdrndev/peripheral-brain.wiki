@@ -1,0 +1,1 @@
+its sort of like regex or binary where a certain code evaluates to a string
