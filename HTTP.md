@@ -1,0 +1,1 @@
+hypertext transfer protocol. denotes communication between apllications/ networks
