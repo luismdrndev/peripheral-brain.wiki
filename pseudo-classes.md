@@ -1,0 +1,1 @@
+specifies the state of a certain element based on application activity such as button: hover
