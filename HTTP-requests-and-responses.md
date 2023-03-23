@@ -1,0 +1,1 @@
+get post delete and put where the server decides how to respond to a request based on type
