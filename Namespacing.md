@@ -1,0 +1,1 @@
+for the most part we use camelcase but with certain types of variables sometimes we use underscores or dashes etc
