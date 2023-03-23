@@ -1,0 +1,1 @@
+if the statement before question mark is true it will return statement in front of colon if it s is false it will run what comes after
