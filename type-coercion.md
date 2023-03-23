@@ -1,0 +1,1 @@
+declare variables only with type so strreing
