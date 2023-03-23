@@ -1,0 +1,1 @@
+git push pull fetch these are all command line prefixes often used to modify git repositories
