@@ -1,0 +1,1 @@
+server can require certain criteria to be met in order to respond with intended data
