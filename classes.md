@@ -1,0 +1,1 @@
+special function in javascript that builds an object
