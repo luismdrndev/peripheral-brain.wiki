@@ -1,0 +1,1 @@
+rest api calls are easier to understand and can include xml, plain text html or json
