@@ -1,0 +1,1 @@
+required information that resembles object with key value pairs that specify request parameters/ permissions
