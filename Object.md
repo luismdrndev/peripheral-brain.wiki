@@ -1,0 +1,1 @@
+objects have methods such as hasownproperty or object.assign which modifies or adds key value pairs
