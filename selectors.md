@@ -1,0 +1,1 @@
+syntax for targeting only certain elements on page
