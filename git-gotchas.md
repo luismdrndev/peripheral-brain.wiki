@@ -1,0 +1,1 @@
+1. you have to specify a branch name when checking out or pushing etc. 2. git can only be used in git directories. 3. only add and commit specific folders not the entire repo
