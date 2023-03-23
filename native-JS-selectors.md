@@ -1,0 +1,1 @@
+js has built in syntax for targeting specific elements on page
