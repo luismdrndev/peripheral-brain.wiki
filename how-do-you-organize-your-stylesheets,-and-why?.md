@@ -1,0 +1,1 @@
+each page gets its won style sheet in order to keep interference to a minimum
