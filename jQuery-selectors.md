@@ -1,0 +1,1 @@
+jquery library has selectors for elements that allow for modification or run code based on certain events like on click
