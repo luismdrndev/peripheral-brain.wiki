@@ -1,0 +1,1 @@
+basically translating a non browser compatible language into javascript
