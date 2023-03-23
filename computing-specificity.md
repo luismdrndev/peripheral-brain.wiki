@@ -1,0 +1,1 @@
+selecting an element with one selector will take priority over another
