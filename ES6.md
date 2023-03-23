@@ -1,0 +1,1 @@
+released in 2015 it is the latest version of javascript with tons of useful new features that build on es5 or deprecate some es5 features
