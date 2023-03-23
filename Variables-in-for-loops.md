@@ -1,0 +1,1 @@
+always declare i with let. in for (in statement) the first variable declaration is the value at each index and second input is the collection to be looped over
