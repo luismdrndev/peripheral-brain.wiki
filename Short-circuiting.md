@@ -1,0 +1,1 @@
+using the and and operator you can have second statement after andand run if the statement before is true or return false if first statement i false
