@@ -1,0 +1,1 @@
+100-denotes information sent back. 200- means request was succesfull and you will receive data. 300- is a redirect notice. 400- client side errr. 500-server side error
