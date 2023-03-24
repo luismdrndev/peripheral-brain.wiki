@@ -1,0 +1,1 @@
+state management system that uses action dispatchers and a single store to update and provide state values
