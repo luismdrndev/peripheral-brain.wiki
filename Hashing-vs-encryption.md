@@ -1,0 +1,1 @@
+hashing translates value into another value. encryption switches placement of values in a way that can be reversed
