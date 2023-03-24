@@ -1,0 +1,1 @@
+javascript superset that react uses to implement virtual dom. must be compiled to be interpreted by browser
