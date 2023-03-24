@@ -1,0 +1,1 @@
+i would just look up examples of how certain components/ features are tested on different websites and implement a new test with relevant values
