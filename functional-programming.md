@@ -1,0 +1,1 @@
+refers to relying primarily on functions to implement features in javascript
