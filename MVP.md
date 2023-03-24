@@ -1,0 +1,1 @@
+minium viable product. this is a working application that does not include all desired features/styling of the final project
