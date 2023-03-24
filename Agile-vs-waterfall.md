@@ -1,0 +1,1 @@
+in agile work environments tasks are divided amongst team members to actively collaborate. waterfall people hand down finished products to the next part of the chain
