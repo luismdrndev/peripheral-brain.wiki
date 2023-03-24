@@ -1,0 +1,1 @@
+using objects instead of relying on logic and functions to implement. javascript is not technically an object oriented language
