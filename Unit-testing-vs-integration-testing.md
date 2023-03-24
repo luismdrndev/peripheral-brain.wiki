@@ -1,0 +1,1 @@
+unit tests only tests specific isolated modules of an appication while integration testing tests for cohesion
