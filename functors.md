@@ -1,0 +1,1 @@
+refers to a method that transforms all values in one go like .map
