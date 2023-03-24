@@ -1,0 +1,1 @@
+both test an entire application but with smoke testing you test as you go focusing on certain parts before moving forward. end to end tests the final product/entire app
