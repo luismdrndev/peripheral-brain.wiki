@@ -1,0 +1,1 @@
+mocha and chai are often used in conjunction for front end and back end unit tests. jest is mainly for react and does depend on other libraries. rtl react testing library comes with npx app creators. cypress is for react but has more features
