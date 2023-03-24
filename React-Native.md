@@ -1,0 +1,1 @@
+react framework for building mobile apps. uses own styling and instead of html components it uses android/apple components
