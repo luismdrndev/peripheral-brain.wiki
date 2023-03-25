@@ -1,0 +1,1 @@
+refers to a value manipulation syntax that changes every value individually instead of modifying each one with a global model
