@@ -1,0 +1,1 @@
+anonymous arrow functions like with map and reduce
