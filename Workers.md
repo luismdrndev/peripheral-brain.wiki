@@ -1,0 +1,1 @@
+javascript file that runs in the background and is not dependent on the html to load in order to finish executing
