@@ -1,0 +1,1 @@
+model view controller architectural pattern where a user changes something in the view then the controller handles the change then updates the model which when loaded updates the view
