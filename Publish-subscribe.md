@@ -1,0 +1,1 @@
+designed for reliability and scalability. topics/ messages/ subscriptions/ subscribers/ publishers. this dictates data transfer among network.
