@@ -1,0 +1,1 @@
+most standard application type where one computer loads client another one for server/ database
