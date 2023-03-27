@@ -1,0 +1,1 @@
+application building practice where the different functionalities of a service are split instead of put into one framework
