@@ -1,0 +1,1 @@
+software "glue" that provides communication between different applications
