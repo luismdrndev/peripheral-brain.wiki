@@ -1,0 +1,1 @@
+the division between client and server is essential for performance optimization and security. the client sends requests to the server and the n based on the response data is sent back
