@@ -1,0 +1,1 @@
+multiple pieces of code or functionality are dependent on the same variable/ code and interfere with each other undesirably. this often results in bugs. 
