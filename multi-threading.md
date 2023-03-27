@@ -1,0 +1,1 @@
+using web workers to split up execution of heavy code so that tabs and webpages are not hindered by slow execution times
