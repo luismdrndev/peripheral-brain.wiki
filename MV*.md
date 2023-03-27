@@ -1,0 +1,1 @@
+model represents data/ variable and view represents the html stuff. * is anything that binds these together
