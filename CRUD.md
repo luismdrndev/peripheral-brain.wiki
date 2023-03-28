@@ -1,0 +1,1 @@
+create read edit delete. slang for types of requests sent from client to server
