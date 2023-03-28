@@ -1,0 +1,1 @@
+sanitize input, route data to include purest data possible. choose ssr or csr
