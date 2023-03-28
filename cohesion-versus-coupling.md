@@ -1,0 +1,1 @@
+Cohesion is defined as the degree of relationship between elements of the same module. Coupling is defined as the degree of interdependence between the modules
