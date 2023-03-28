@@ -1,0 +1,1 @@
+An advantage of doing so is that the Web layer does not need to know anything about the Data layer. It is abstracted away from the Data layer. All that it needs to be concerned with, is that it can delegate requests to the Business layer, and the business layer would take care of rest of the flow. Layering in an application is, in a way, abstracting away complexity.
