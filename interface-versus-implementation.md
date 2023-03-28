@@ -1,0 +1,1 @@
+An interface describes what a data structure does, while an implementation describes how the data structure does it.
