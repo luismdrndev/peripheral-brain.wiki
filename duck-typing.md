@@ -1,0 +1,1 @@
+What do I mean by this? Well, duck typing means that if two or more unrelated objects respond to the same method name, they are all ducks. Even if they aren’t. But as far as JavaScript is concerned they are, and if JavaScript thinks they are all ducks and we get the desired output, they might as well all be ducks.
