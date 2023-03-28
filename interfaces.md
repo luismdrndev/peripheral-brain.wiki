@@ -1,0 +1,1 @@
+An interface between components is a set of operations performed by a hardware or software element in the system. A component realizes an interface if it supports the interface; another component then uses that interface.
