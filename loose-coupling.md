@@ -1,0 +1,1 @@
+practice in system design where components depend on each other the least amount possible
