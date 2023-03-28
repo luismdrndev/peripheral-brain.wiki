@@ -1,0 +1,1 @@
+A stateless app is an application program that does not save client data generated in one session for use in the next session with that client
