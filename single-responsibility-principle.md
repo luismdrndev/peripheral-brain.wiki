@@ -1,0 +1,1 @@
+every class module or function in a program should have one function
