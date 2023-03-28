@@ -1,0 +1,1 @@
+seperating functionality among individual units so that they dont perform the same tasks
