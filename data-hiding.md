@@ -1,0 +1,1 @@
+Data hiding is the ability of objects to shield variables from external access. It is a useful consequence of the encapsulation principle. Those variables marked as private can only be seen or modified through the use of public accessor (getter) and mutator (setter) methods. This permits validity checking at run time
