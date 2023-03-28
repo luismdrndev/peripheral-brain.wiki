@@ -1,0 +1,1 @@
+crud operations get post put delete. each represents what kind of request is being sent or received
